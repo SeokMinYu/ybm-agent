@@ -1,0 +1,8 @@
+# 지식베이스는 공개 저장소에 올리지 않는다 (Cloudflare KV에만 업로드)
+knowledge/
+kb.json
+
+node_modules/
+.wrangler/
+.dev.vars
+.env*

@@ -1,0 +1,21 @@
+name = "ybm-agent"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[ai]
+binding = "AI"
+
+# 1) npx wrangler kv namespace create KB  실행 후 출력된 id로 바꿔 주세요.
+[[kv_namespaces]]
+binding = "KB"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[vars]
+# 다른 Workers AI 모델로 바꾸고 싶으면 여기만 수정
+MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+
+# 비밀값은 여기 쓰지 말고 secret으로 등록하세요:
+#   npx wrangler secret put APP_PASSWORD     (접속 비밀번호)
+#   npx wrangler secret put SESSION_SECRET   (아무 긴 랜덤 문자열)
+#   npx wrangler secret put TAVILY_API_KEY   (선택: 웹검색용)
