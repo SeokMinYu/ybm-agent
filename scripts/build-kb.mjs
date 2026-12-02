@@ -2,9 +2,10 @@
 // 민감정보 패턴이 하나라도 있으면 빌드를 멈춘다.
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { findSensitive } from '../src/guard.js';
 
-const dir = new URL('../knowledge/', import.meta.url).pathname;
+const dir = fileURLToPath(new URL('../knowledge/', import.meta.url));
 const files = readdirSync(dir).filter((f) => f.endsWith('.md')).sort();
 const chunks = [];
 const problems = [];
