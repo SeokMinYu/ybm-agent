@@ -61,7 +61,7 @@ export const PAGE = `<!DOCTYPE html>
     <button class="ghost" id="logout">로그아웃</button>
   </header>
   <main id="scroll"><div class="wrap" id="log">
-    <div class="msg bot">안녕하세요! YBM 사이트들의 기능, 메뉴, 사용 흐름, 기술 스택을 안내해 드려요.
+    <div class="msg bot">안녕하세요! 유석민 대리가 작업하고 있는 YBM 사이트들의 기능, 메뉴, 사용 흐름, 기술 스택을 안내해 드려요.
 DB 테이블·계정·개인정보 같은 민감정보는 안내하지 않아요.</div>
     <div class="chips" id="chips"></div>
   </div></main>
@@ -77,7 +77,7 @@ DB 테이블·계정·개인정보 같은 민감정보는 안내하지 않아요
 <script>
 const $ = (id) => document.getElementById(id);
 const history = [];
-const examples = ['사이트 전체 목록 보여줘', 'wow.ybmpine.com은 뭐 하는 곳이야?', '교재몰 환불 흐름 알려줘', 'ECC 아이러닝 프로그램 구성은?', '토익스피킹 모의테스트 연동 구조 설명해줘'];
+const examples = ['사이트 전체 목록 보여줘', 'wow.ybmpine.com은 뭐 하는 곳이야?', '교재몰 환불 흐름 알려줘', 'ECC 아이러닝 프로그램 구성은?'];
 
 function esc(s) { return s.replace(/[&<>"']/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' })[c]); }
 function md(s) {
