@@ -1,0 +1,19 @@
+name = "ybm-tutor-demo"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[ai]
+binding = "AI"
+
+# 로그인 시도 횟수 제한용. ybm-agent와 같은 KV를 함께 씁니다(키 이름이 달라 섞이지 않음).
+[[kv_namespaces]]
+binding = "KB"
+id = "67b1e454f35741b59d86ecd9154a65b4"
+
+[vars]
+MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+
+# 비밀값 (이 Worker에 따로 등록):
+#   npx wrangler secret put APP_PASSWORD
+#   npx wrangler secret put SESSION_SECRET
